@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Жылан ойыны</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <h1>🐍 Жылан ойыны</h1>
+
+    <div class="score-board">
+        <div>Ұпай: <span id="score">0</span></div>
+        <div>Рекорд: <span id="highScore">0</span></div>
+    </div>
+
+    <div class="game-container">
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+        
+        <div id="overlay">
+            <h2 id="statusTitle">Ойынға қош келдіңіз!</h2>
+            <p id="statusDesc">Алмаларды жеп, ұпай жинаңыз. Телефонда экранды саусақпен сырғытып басқарыңыз.</p>
+            <button id="startBtn" class="start-btn">Бастау</button>
+        </div>
+    </div>
+
+    <div class="hint">Басқару: пернетақтадағы бағыттауыштар (немесе W, A, S, D)</div>
+
+    <!-- Скрипттерді ретімен қосу -->
+    <script src="js/config.js"></script>
+    <script src="js/input.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
